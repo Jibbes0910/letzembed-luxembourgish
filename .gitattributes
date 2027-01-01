@@ -1,0 +1,3 @@
+# Preserve exact bytes for verified assets on every platform.
+src/letzembed/retrieval/large.json text eol=lf
+*.safetensors binary

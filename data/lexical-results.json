@@ -1,0 +1,59 @@
+{
+  "revision": "3f37054cde8ea01b89126abf8d3252b5bd6fa783",
+  "results": {
+    "LETZ-SYN-test.jsonl": {
+      "pairs": 602,
+      "contexts": 299,
+      "overlap_pairs": 40,
+      "dev_or_test_overlap_pairs": 10
+    },
+    "LETZ-SYN-train.jsonl": {
+      "pairs": 9224,
+      "contexts": 3785,
+      "overlap_pairs": 1044,
+      "dev_or_test_overlap_pairs": 184
+    },
+    "LETZ-SYN-val.jsonl": {
+      "pairs": 602,
+      "contexts": 298,
+      "overlap_pairs": 26,
+      "dev_or_test_overlap_pairs": 2
+    },
+    "LETZ-TOP-test.jsonl": {
+      "pairs": 2238,
+      "contexts": 591,
+      "overlap_pairs": 380,
+      "dev_or_test_overlap_pairs": 78
+    },
+    "LETZ-TOP-train.jsonl": {
+      "pairs": 19538,
+      "contexts": 4465,
+      "overlap_pairs": 3442,
+      "dev_or_test_overlap_pairs": 660
+    },
+    "LETZ-TOP-val.jsonl": {
+      "pairs": 2242,
+      "contexts": 589,
+      "overlap_pairs": 438,
+      "dev_or_test_overlap_pairs": 88
+    },
+    "LETZ-WoT-test.jsonl": {
+      "pairs": 20140,
+      "contexts": 2893,
+      "overlap_pairs": 1662,
+      "dev_or_test_overlap_pairs": 266
+    },
+    "LETZ-WoT-train.jsonl": {
+      "pairs": 160542,
+      "contexts": 17070,
+      "overlap_pairs": 19766,
+      "dev_or_test_overlap_pairs": 3882
+    },
+    "LETZ-WoT-val.jsonl": {
+      "pairs": 20154,
+      "contexts": 2892,
+      "overlap_pairs": 1690,
+      "dev_or_test_overlap_pairs": 300
+    }
+  }
+}

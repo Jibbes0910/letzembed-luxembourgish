@@ -1,0 +1,56 @@
+{
+  "labse": {
+    "repo": "sentence-transformers/LaBSE",
+    "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+    "files": {
+      "model.safetensors": [
+        "77d8e1f2dbab6eb5d3c261ce9d3dbf1e3c69e02938c95f934f94f42c22dfa31f",
+        1883734344
+      ],
+      "config.json": [
+        "b6bd83d561db8d2ccb7f44dafcd945e39bea16dc2819072ffb10adb45608b029",
+        804
+      ],
+      "tokenizer.json": [
+        "d09046654dc5151fc313613f16768b6ecc1e5e3bddbc9c8aca209a5f23fe3cd3",
+        9621556
+      ]
+    }
+  },
+  "multilingual-e5-large": {
+    "repo": "intfloat/multilingual-e5-large",
+    "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "files": {
+      "model.safetensors": [
+        "020afdebf2762b29fcaf286629a96c3b3b65af241f6a08226b1cfee60a21def6",
+        2239611368
+      ],
+      "config.json": [
+        "e42d98d0c211928d788467aa951000391017f647c76ca8ce2ef6dd8d0c9ce5ca",
+        690
+      ],
+      "tokenizer.json": [
+        "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+        17082660
+      ]
+    }
+  },
+  "multilingual-e5-large-instruct": {
+    "repo": "intfloat/multilingual-e5-large-instruct",
+    "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+    "files": {
+      "model.safetensors": [
+        "dd6b6e4f52db0a7aff83a13d10e6c5342ef9f6ab799bad3221f4b35ef390fa85",
+        1119825680
+      ],
+      "config.json": [
+        "d185df634c872f06fc6dcb3bad4375d3c447234baea8a6e548103f653b595a35",
+        690
+      ],
+      "tokenizer.json": [
+        "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af",
+        17082756
+      ]
+    }
+  }
+}

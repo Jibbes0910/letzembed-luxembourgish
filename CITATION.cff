@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "Please cite the software and data sources. See NOTICE.md for the license applicable to each component."
+title: "LëtzEmbed"
+type: software
+authors:
+  - name: "LëtzEmbed contributors"
+abstract: "Luxembourgish sentence embeddings and multilingual semantic search with a fine-tuned LaBSE projection."
+version: "0.4.0rc1"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+  - CC0-1.0
+keywords:
+  - Luxembourgish
+  - sentence embeddings
+  - semantic search
+references:
+  - type: conference-paper
+    title: "Language-agnostic BERT Sentence Embedding"
+    authors:
+      - name: "Fangxiaoyu Feng"
+      - name: "Yinfei Yang"
+      - name: "Daniel Cer"
+      - name: "Naveen Arivazhagan"
+      - name: "Wei Wang"
+    year: 2022
+    doi: "10.18653/v1/2022.acl-long.62"
+  - type: data
+    title: "Lëtzebuerger Online Dictionnaire – Linguistesch Daten"
+    authors:
+      - name: "Zenter fir d’Lëtzebuerger Sprooch"
+    url: "https://data.public.lu/fr/datasets/letzebuerger-online-dictionnaire-lod-linguistesch-daten/"
+  - type: data
+    title: "Méisproochegen Iwwersetzungskorpus fir d’Lëtzebuergescht"
+    authors:
+      - name: "Zenter fir d’Lëtzebuerger Sprooch"
+    url: "https://data.public.lu/en/datasets/meisproochegen-iwwersetzungskorpus-fir-dletzebuergescht/"
+  - type: data
+    title: "LETZ-SYN v2.0"
+    authors:
+      - family-names: Philippy
+        given-names: Fred
+      - family-names: Haddadan
+        given-names: Shohreh
+      - family-names: Guo
+        given-names: Siwen
+    url: "https://huggingface.co/datasets/fredxlpy/LETZ/tree/3f37054cde8ea01b89126abf8d3252b5bd6fa783/v2.0/LETZ-SYN"
+    license: CC-BY-4.0
+  - type: data
+    title: "Schreifmaschinn – Trainingsdaten CC0"
+    authors:
+      - name: "Zenter fir d’Lëtzebuerger Sprooch"
+    url: "https://data.public.lu/fr/datasets/schreifmaschinn-trainingsdaten-cc0/"
+    license: CC0-1.0
+  - type: data
+    title: "NevIR: Negation in Neural Information Retrieval"
+    authors:
+      - family-names: Weller
+        given-names: Orion
+      - family-names: Lawrie
+        given-names: Dawn
+      - family-names: Van Durme
+        given-names: Benjamin
+    url: "https://huggingface.co/datasets/orionweller/NevIR/tree/6263585072ce3b435ed09658613553fbf4e74184"
+    license: MIT

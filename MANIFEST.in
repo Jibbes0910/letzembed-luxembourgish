@@ -1,0 +1,12 @@
+include NOTICE.md
+recursive-include docs *.md *.json *.svg *.py
+recursive-include training *.py *.json
+recursive-include evaluation *.py *.json
+recursive-include examples *.py
+recursive-include embeddings *.py *.md
+include embeddings/lod.safetensors
+include build_backend.py
+include CITATION.cff
+recursive-include data *.json *.md *.py *.txt
+include Dockerfile .dockerignore
+include docs/figures/explorer.png

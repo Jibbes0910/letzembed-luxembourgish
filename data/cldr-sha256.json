@@ -1,0 +1,14 @@
+{
+  "de-annotations.json": "4cf155867afb33b66b935edaac882e316c9c96a675e9c4a39af35c07f382d87c",
+  "de-languages.json": "712b2659074ef04e75e54c0cb7502e3a63dcd473c47e989a65300175b6ef9f83",
+  "de-territories.json": "e5b7a831cd70afeaad10a56360c08e2d970e9fe79f254ee8d937a7dfa13686b7",
+  "en-annotations.json": "6b6b6e0e5f211bc31cf3fa39f385d80dea6cd19ee19bbc6db9071fce3ae5d360",
+  "en-languages.json": "6180f817207decbc0f9cd0deb34ed0bad3256ff4d03c3c4252706285e8636b88",
+  "en-territories.json": "1326fb3bcdf8b8cf63df73ea02ea7f8bf7a8362cbb60bd12bcdb53f3ad22bf04",
+  "fr-annotations.json": "8448e38ec2e5a377dbaa0b9a552b46cb1d1674c972208836ab5ab52311600f1d",
+  "fr-languages.json": "49c4f489e321f62ec64e3950045225a6aa2d4accc71584dfde262083679215d9",
+  "fr-territories.json": "42d67b78cb74ffe87380db1d702d06be995c3082d7f711ffd6e75a721133c5e0",
+  "lb-annotations.json": "8c9c0355f85afdfb8654f9dd74f160d7fa01bc2243d1d70be134c8d020fbbda9",
+  "lb-languages.json": "d852a02221cfc9900871a64b962cac9ac70d91832c5aea66a356c05e53cc6183",
+  "lb-territories.json": "12079581e57ea0896f10c77fcf47efa75e9d0fc9f411820e86c23a4ce58c68da"
+}

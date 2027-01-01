@@ -1,0 +1,49 @@
+{
+  "revision": "809f72b2198ac029b3986c05daf3760b5942b483",
+  "fingerprint": "41caa8799c3cb8007d6d4d1e86e778d3aba1d5198c425709d4afbd6156a198a6",
+  "no_answer_excluded": 8,
+  "all": {
+    "lb": {
+      "original": 5,
+      "paraphrase": 3,
+      "both": 3
+    },
+    "de": {
+      "original": 5,
+      "paraphrase": 5,
+      "both": 5
+    },
+    "fr": {
+      "original": 5,
+      "paraphrase": 4,
+      "both": 4
+    },
+    "en": {
+      "original": 5,
+      "paraphrase": 5,
+      "both": 5
+    }
+  },
+  "current": {
+    "lb": {
+      "original": 5,
+      "paraphrase": 3,
+      "both": 3
+    },
+    "de": {
+      "original": 5,
+      "paraphrase": 5,
+      "both": 5
+    },
+    "fr": {
+      "original": 5,
+      "paraphrase": 4,
+      "both": 4
+    },
+    "en": {
+      "original": 5,
+      "paraphrase": 5,
+      "both": 5
+    }
+  }
+}

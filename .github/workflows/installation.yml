@@ -1,0 +1,98 @@
+name: Installation
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.11', '3.13']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ".[web]" httpx
+      - run: python -m unittest discover -s tests
+      - run: python -m unittest training.test_recipes training.test_cache training.test_distill evaluation.test_udhr data.test_audit data.test_speech data.test_synonyms evaluation.test_native_compare training.test_lexical_metric training.test_native training.test_negation
+      - run: letzembed neighbors embeddings/lod.safetensors 892 -k 2
+      - run: python -m pip check
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: docker build -t letzembed .
+      - name: Verify container authentication and bundled vectors
+        run: |
+          secret="$(mktemp -d)/password"
+          openssl rand -hex 32 > "$secret"
+          chmod 444 "$secret"
+          docker run -d --name smoke -p 127.0.0.1:8765:8765 -v "$secret:/run/secrets/letzembed:ro" letzembed
+          trap 'docker logs smoke; docker stop smoke' EXIT
+          curl --retry 15 --retry-all-errors --retry-delay 1 -fsS -u "letzembed:$(cat "$secret")" http://127.0.0.1:8765/info | grep '"rows":4868'
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8765/info)" = 401
+          curl -fsS -u "letzembed:$(cat "$secret")" http://127.0.0.1:8765/ | grep 'Explore sentence similarity'
+          curl -fsS -u "letzembed:$(cat "$secret")" -H "Content-Type: application/json" -d '{"row":892,"k":1}' http://127.0.0.1:8765/search | grep '"row":893'
+  artifacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install build
+      - run: python -m build
+      - run: python -m pip install dist/*.whl
+      - name: Verify installed wheel outside checkout
+        working-directory: ${{ runner.temp }}
+        run: |
+          python - <<'PY'
+          import letzembed
+          from letzembed import large
+          for name, digest in [("large.json", large.MANIFEST), ("large.safetensors", large.PROJECTIONS)]:
+              assert letzembed.checksum(large.ROOT / name) == digest
+          from pathlib import Path
+          path=Path(letzembed.__file__).parent / "collections/lod.safetensors"
+          assert letzembed.Index.open_vectors(path).neighbors(892,1)[0]["row"] == 893
+          PY
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/letzembed/labse
+          key: labse-v1
+      - run: letzembed setup
+      - run: |
+          python - <<'PY'
+          import numpy as np
+          from letzembed import Index, Encoder
+          stored=Index.open_vectors("embeddings/lod.safetensors")
+          index=Index.load(Encoder(),"embeddings/lod.safetensors")
+          sentence=index.texts[892]
+          assert index.search(sentence,1)[0]["row"]==892
+          rows=np.unique(np.append(np.linspace(0,len(index.texts)-1,32,dtype=int),892))
+          texts=[index.texts[i] for i in rows]
+          fresh=index.encoder.encode(texts)
+          scores=np.sum(fresh*stored.vectors[rows],axis=1)
+          print("Cross-runtime minimum, median, reference",scores.min(),np.median(scores),float(index.encoder.encode([sentence])[0] @ stored.vectors[892]))
+          assert np.min(np.sum(fresh*index.vectors[rows],axis=1))>0.95
+          sample=Index(index.encoder,texts)
+          sample.save("native.index")
+          reloaded=Index.load(index.encoder,"native.index")
+          assert np.min(np.sum(fresh*reloaded.vectors,axis=1))>0.999
+          assert reloaded.search(sentence,1)[0]["text"]==sentence
+          PY

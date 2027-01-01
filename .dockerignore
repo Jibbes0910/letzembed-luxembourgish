@@ -1,0 +1,16 @@
+*
+!pyproject.toml
+!build_backend.py
+!README.md
+!LICENSE
+!NOTICE.md
+!LICENSES/
+!src/
+!embeddings/
+embeddings/*
+!embeddings/lod.safetensors
+**/__pycache__
+**/*.egg-info
+!data/
+data/*
+!data/UNICODE-LICENSE.txt

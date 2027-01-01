@@ -1,0 +1,1777 @@
+{
+  "seed": 20270102,
+  "initial": "725e40bcafc63c15537784b384338f88099d90507526e8f83f2c4b371ac1656a",
+  "weights_sha256": "d0951dfb5357a0efa97e30df0aec7c6b972f3187fa74cbbbac43830eab8b2cd1",
+  "selection": {
+    "fraction": 0.05,
+    "dropout": 0,
+    "lr": 8e-05,
+    "temperature": 0.05,
+    "gloss_repeats": 1,
+    "epoch": 2,
+    "metrics": {
+      "en_lb": 761,
+      "de_lb": 760,
+      "fr_lb": 760,
+      "example_gloss": 185,
+      "gloss_example": 193
+    },
+    "loss": 0.09003939479589462
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 184,
+        "gloss_example": 192
+      }
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.24694538116455078
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.24694538116455078
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.24694538116455078
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.22745198011398315
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.22745198011398315
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 193
+      },
+      "loss": 0.22745198011398315
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 181,
+        "gloss_example": 190
+      },
+      "loss": 0.21313874423503876
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.21313874423503876
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.21313874423503876
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 182,
+        "gloss_example": 190
+      },
+      "loss": 0.19975435733795166
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.19975435733795166
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.19975435733795166
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 188
+      },
+      "loss": 0.19108301401138306
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.19108301401138306
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.19108301401138306
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 756,
+        "example_gloss": 183,
+        "gloss_example": 188
+      },
+      "loss": 0.18774348497390747
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 184,
+        "gloss_example": 190
+      },
+      "loss": 0.18774348497390747
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00012,
+      "temperature": 0.08,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.18774348497390747
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 758,
+        "fr_lb": 755,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.43985986709594727
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.43985986709594727
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.43985986709594727
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 758,
+        "fr_lb": 755,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.39466217160224915
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 181,
+        "gloss_example": 190
+      },
+      "loss": 0.39466217160224915
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 183,
+        "gloss_example": 191
+      },
+      "loss": 0.39466217160224915
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 758,
+        "fr_lb": 754,
+        "example_gloss": 181,
+        "gloss_example": 188
+      },
+      "loss": 0.3678925633430481
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 181,
+        "gloss_example": 189
+      },
+      "loss": 0.3678925633430481
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 191
+      },
+      "loss": 0.3678925633430481
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 759,
+        "de_lb": 758,
+        "fr_lb": 752,
+        "example_gloss": 182,
+        "gloss_example": 186
+      },
+      "loss": 0.3606168329715729
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 183,
+        "gloss_example": 189
+      },
+      "loss": 0.3606168329715729
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.3606168329715729
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 758,
+        "de_lb": 758,
+        "fr_lb": 752,
+        "example_gloss": 180,
+        "gloss_example": 188
+      },
+      "loss": 0.34601613879203796
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 182,
+        "gloss_example": 190
+      },
+      "loss": 0.34601613879203796
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 756,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.34601613879203796
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 759,
+        "de_lb": 758,
+        "fr_lb": 753,
+        "example_gloss": 180,
+        "gloss_example": 186
+      },
+      "loss": 0.3398300111293793
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 755,
+        "example_gloss": 181,
+        "gloss_example": 189
+      },
+      "loss": 0.3398300111293793
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 0.00025,
+      "temperature": 0.1,
+      "gloss_repeats": 3,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 190
+      },
+      "loss": 0.3398300111293793
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 758,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.10679703950881958
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 192
+      },
+      "loss": 0.10679703950881958
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.10679703950881958
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 758,
+        "example_gloss": 183,
+        "gloss_example": 190
+      },
+      "loss": 0.09003939479589462
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.09003939479589462
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 760,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.09003939479589462
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 190
+      },
+      "loss": 0.08855259418487549
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.08855259418487549
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.08855259418487549
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 189
+      },
+      "loss": 0.08070158213376999
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 190
+      },
+      "loss": 0.08070158213376999
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 760,
+        "example_gloss": 183,
+        "gloss_example": 193
+      },
+      "loss": 0.08070158213376999
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 189
+      },
+      "loss": 0.07706553488969803
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 190
+      },
+      "loss": 0.07706553488969803
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 183,
+        "gloss_example": 193
+      },
+      "loss": 0.07706553488969803
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 189
+      },
+      "loss": 0.07632457464933395
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 190
+      },
+      "loss": 0.07632457464933395
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0,
+      "lr": 8e-05,
+      "temperature": 0.05,
+      "gloss_repeats": 1,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 183,
+        "gloss_example": 193
+      },
+      "loss": 0.07632457464933395
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.24031288921833038
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.24031288921833038
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.24031288921833038
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 192
+      },
+      "loss": 0.22966192662715912
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 760,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.22966192662715912
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.22966192662715912
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.22797413170337677
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 760,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.22797413170337677
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.22797413170337677
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 180,
+        "gloss_example": 191
+      },
+      "loss": 0.21984124183654785
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.21984124183654785
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.21984124183654785
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 180,
+        "gloss_example": 190
+      },
+      "loss": 0.2197292298078537
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.2197292298078537
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.2197292298078537
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 756,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.2158990502357483
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 184,
+        "gloss_example": 193
+      },
+      "loss": 0.2158990502357483
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.1,
+      "lr": 1.5e-05,
+      "temperature": 0.08,
+      "gloss_repeats": 1,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.2158990502357483
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 758,
+        "example_gloss": 180,
+        "gloss_example": 190
+      },
+      "loss": 0.22456292808055878
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 760,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.22456292808055878
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.22456292808055878
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 180,
+        "gloss_example": 189
+      },
+      "loss": 0.19829055666923523
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 184,
+        "gloss_example": 193
+      },
+      "loss": 0.19829055666923523
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.19829055666923523
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 755,
+        "example_gloss": 181,
+        "gloss_example": 188
+      },
+      "loss": 0.1876118928194046
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.1876118928194046
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.1876118928194046
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 189
+      },
+      "loss": 0.17618021368980408
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.17618021368980408
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.17618021368980408
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 186
+      },
+      "loss": 0.16679908335208893
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.16679908335208893
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.16679908335208893
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 182,
+        "gloss_example": 187
+      },
+      "loss": 0.1601889580488205
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.1601889580488205
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.15,
+      "lr": 2.5e-05,
+      "temperature": 0.06,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.1601889580488205
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.449366956949234
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.449366956949234
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 1,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.449366956949234
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 183,
+        "gloss_example": 192
+      },
+      "loss": 0.4420345425605774
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4420345425605774
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 2,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4420345425605774
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.4388551115989685
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4388551115989685
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 3,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4388551115989685
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.4331449568271637
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4331449568271637
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 4,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4331449568271637
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 182,
+        "gloss_example": 191
+      },
+      "loss": 0.4289976954460144
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 758,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4289976954460144
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 5,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.4289976954460144
+    },
+    {
+      "fraction": 1.0,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 759,
+        "fr_lb": 756,
+        "example_gloss": 181,
+        "gloss_example": 191
+      },
+      "loss": 0.42687922716140747
+    },
+    {
+      "fraction": 0.25,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 760,
+        "de_lb": 760,
+        "fr_lb": 757,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.42687922716140747
+    },
+    {
+      "fraction": 0.05,
+      "dropout": 0.05,
+      "lr": 5e-06,
+      "temperature": 0.1,
+      "gloss_repeats": 2,
+      "epoch": 6,
+      "metrics": {
+        "en_lb": 761,
+        "de_lb": 760,
+        "fr_lb": 759,
+        "example_gloss": 185,
+        "gloss_example": 193
+      },
+      "loss": 0.42687922716140747
+    }
+  ],
+  "test": {
+    "baseline": {
+      "en_lb": 1123,
+      "de_lb": 1135,
+      "fr_lb": 1131,
+      "example_gloss": 205,
+      "gloss_example": 203
+    },
+    "candidate": {
+      "en_lb": 1123,
+      "de_lb": 1135,
+      "fr_lb": 1130,
+      "example_gloss": 204,
+      "gloss_example": 203
+    }
+  }
+}

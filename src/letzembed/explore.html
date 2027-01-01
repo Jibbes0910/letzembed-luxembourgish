@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LëtzEmbed · Sentence explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122e37;background:#f6f7f3;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1060px,91vw);margin:auto}header,.row,.top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{height:88px;border-bottom:1px solid #ccd7d3}header strong{font-size:23px;letter-spacing:-1px}
+header strong:before{content:"";display:inline-block;width:25px;height:20px;margin-right:10px;transform:skewY(-18deg);background:repeating-linear-gradient(90deg,#007569 0 4px,transparent 4px 7px)}
+small,.label{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1px;color:#476365}
+h1{font:normal clamp(36px,5.6vw,65px)/1.07 Georgia,serif;letter-spacing:-1.6px;margin:40px 0 14px}
+p{margin:8px 0 20px;color:#476365}section{display:grid;grid-template-columns: minmax(0,4fr) minmax(0,6fr);gap:24px;margin-top:30px}
+aside,article{padding:27px;border-radius:17px}aside{background:#123a40;color:white;align-self:start}aside p,aside .label{color:#beddda}
+article{background:white;border:1px solid #dde5e2}button,input,textarea{font:inherit;border:0;border-radius:8px;padding:11px 14px}
+input,textarea{color:#122e37;width:100%;margin:7px 0 13px;background:#fff}textarea{resize:vertical;min-height:84px}
+button{color:#103637;background:#a5efcb;cursor:pointer;font-weight:600}button:hover{background:#c9f8e1}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e6a14c}
+blockquote{font:normal 28px/1.35 Georgia,serif;margin:12px 0 28px;overflow-wrap:anywhere}
+nav{display:flex;gap:7px;margin:0 0 20px;flex-wrap:wrap}nav button{font-size:14px;padding:8px 12px;background:#285157;color:#fff}nav button:hover,nav button[aria-pressed=true]{color:#123a40;background:#a5efcb}
+form button{width:100%}#random{background:transparent;color:#a5efcb;border:1px solid #719a94}
+.hit{display:block;width:100%;background:white;text-align:left;font-size:16px;font-weight:500;line-height:1.45;border-top:1px solid #dde5e2;border-radius:0;padding:16px 3px;color:inherit}
+.hit:hover{background:#f1faf6}.hit span{overflow-wrap:anywhere}.hit b{font:600 15px ui-monospace,monospace;color:#007569}
+.track{display:block;height:5px;margin-top:12px;border-radius:4px;background:#e6efec;overflow:hidden}.track i{display:block;height:100%;background:#008372}
+.top{margin-bottom:12px}#notice{color:#9e3b24}footer{margin:30px 0 45px;color:#476365;font-size:14px}#answer{font:50px Georgia,serif}
+@media(max-width:740px){section{grid-template-columns:100%;gap:15px}header{height:68px}header small{font-size:10px;text-align:right}h1{margin-top:24px}aside,article{padding:20px}blockquote{font-size:24px;margin-bottom:16px}}
+</style>
+<main><header><strong>LëtzEmbed</strong><small id="stats">Loading index…</small></header>
+<h1>Explore sentence similarity</h1>
+<p>Choose a result to see its closest neighbors in the collection.</p>
+<section><aside>
+<nav><button data-tab="browse" aria-pressed="true">Browse</button><button data-tab="search" hidden>Search</button><button data-tab="compare" hidden>Compare</button></nav>
+<form id="browse"><label for="number" class="label" id="range">Row</label><input id="number" type="number" min="0" required>
+<div class="row"><button>Go to row</button><button type="button" id="random">Random</button></div></form>
+<form id="search" hidden><label class="label" for="query">Search across languages</label><textarea id="query" maxlength="2048" required></textarea><button>Search collection</button></form>
+<form id="compare" hidden><label class="label" for="first">First sentence</label><textarea id="first" maxlength="2048" required></textarea><label class="label" for="second">Second sentence</label><textarea id="second" maxlength="2048" required></textarea><button>Compare sentences</button></form>
+<p id="mode"></p></aside>
+<article aria-live="polite"><div id="notice" role="alert"></div><small id="caption">Selected sentence</small><blockquote id="current"></blockquote><div class="top"><small id="kind">Nearest neighbors</small><small>Cosine</small></div><div id="results"></div></article></section>
+<footer>Cosine similarity ranges from −1 to 1. Bars show positive similarity. A close match can still differ in meaning.</footer></main>
+<script>
+const $=id=>document.getElementById(id);
+let info,seq=0;
+function tab(name){
+ for(const b of document.querySelectorAll('nav button')){
+  const active=b.dataset.tab===name;
+  b.setAttribute('aria-pressed',String(active));$(b.dataset.tab).hidden=!active;
+ }
+ $('notice').textContent='';
+}
+async function request(path,data){
+ const n=++seq;$('notice').textContent='';
+ try{
+  const res=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  if(!res.ok)throw Error('Check the input and try a shorter sentence.');
+  const result=await res.json(); if(n!==seq)return;
+  $('results').replaceChildren();
+  if(path==='/compare'){
+   $('caption').textContent='First sentence';$('current').textContent=data.first;
+   $('kind').textContent='Second sentence';
+   const p=document.createElement('p');p.textContent=data.second;p.style.overflowWrap='anywhere';
+   const score=document.createElement('div');score.id='answer';score.textContent=result.cosine.toFixed(3);
+   $('results').append(p,score);return;
+  }
+  $('caption').textContent=data.row===undefined?'Search query':'Row '+data.row;
+  $('current').textContent=result.query;$('kind').textContent='Nearest neighbors';
+  for(const hit of result.hits){
+   const b=document.createElement('button');b.className='hit';
+   b.innerHTML='<span class="row"><span></span><b></b></span><span class="track"><i></i></span>';
+   b.querySelector('.row span').textContent=hit.text;
+   b.querySelector('b').textContent=hit.cosine.toFixed(3);
+   b.querySelector('i').style.width=Math.max(0,Math.min(100,hit.cosine*100))+'%';
+   b.onclick=()=>browse(hit.row);$('results').append(b);
+  }
+  if(!result.hits.length)$('results').textContent='No other rows.';
+ }catch(e){if(n===seq)$('notice').textContent=e.message}
+}
+function browse(row){tab('browse');$('number').value=row;request('/search',{row})}
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>tab(b.dataset.tab);
+$('browse').onsubmit=e=>{e.preventDefault();browse(Number($('number').value))};
+$('random').onclick=()=>browse(Math.floor(Math.random()*info.rows));
+$('search').onsubmit=e=>{e.preventDefault();request('/search',{text:$('query').value})};
+$('compare').onsubmit=e=>{e.preventDefault();request('/compare',{first:$('first').value,second:$('second').value})};
+fetch('/info').then(r=>r.json()).then(data=>{
+ info=data;$('number').max=info.rows-1;$('range').textContent='Row 0 – '+(info.rows-1);
+ $('stats').textContent=info.rows.toLocaleString('en')+' rows · '+info.dimensions+' dimensions';
+ $('mode').textContent=info.encode?'Local encoder active.':'Using stored vectors. Start with --encode to search or compare new sentences.';
+ for(const b of document.querySelectorAll('nav button'))if(b.dataset.tab!=='browse')b.hidden=!info.encode;
+ browse(info.rows===4868?892:0)
+}).catch(()=>$('notice').textContent='Unable to load index.');
+</script></html>

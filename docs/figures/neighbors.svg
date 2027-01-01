@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="469" viewBox="0 0 920 469" role="img" aria-labelledby="title detail">
+<title id="title">Which sentences are closest?</title><desc id="detail">“de Chauffer ass um Steier entschlof”   ·   Cosine similarity among 4,868 dictionary examples</desc>
+<rect width="920" height="469" rx="14" fill="#f3f7fa"/>
+<g font-family="system-ui, sans-serif" fill="#132f46">
+<text x="32" y="42" font-size="24" font-weight="700">Which sentences are closest?</text>
+<text x="32" y="72" font-size="17">“de Chauffer ass um Steier entschlof”   ·   Cosine similarity among 4,868 dictionary examples</text>
+<text x="32" y="120" font-size="17">de Chauffer ass um Steierrad entschlof</text><rect x="440" y="103" width="350" height="21" rx="4" fill="#dce6ee"/><rect x="440" y="103" width="333.80" height="21" rx="4" fill="#007c70"/><text x="812" y="120" font-size="17">0.954</text>
+<text x="32" y="166" font-size="17">de Chauffer ass duerch de Stopp gefuer</text><rect x="440" y="149" width="350" height="21" rx="4" fill="#dce6ee"/><rect x="440" y="149" width="247.96" height="21" rx="4" fill="#507ba1"/><text x="812" y="166" font-size="17">0.708</text>
+<text x="32" y="212" font-size="17">de Chauffer ass duerch Rout gefuer</text><rect x="440" y="195" width="350" height="21" rx="4" fill="#dce6ee"/><rect x="440" y="195" width="246.39" height="21" rx="4" fill="#507ba1"/><text x="812" y="212" font-size="17">0.704</text>
+<text x="32" y="258" font-size="17">de Chauffer war ze séier ënnerwee</text><rect x="440" y="241" width="350" height="21" rx="4" fill="#dce6ee"/><rect x="440" y="241" width="227.46" height="21" rx="4" fill="#507ba1"/><text x="812" y="258" font-size="17">0.650</text>
+<path d="M32 291 H888" stroke="#bfd1de"/><text x="32" y="327" font-size="20" font-weight="700">Steier ↔ Renkel</text><text x="230" y="327" font-size="16">Mutual nearest neighbors in the full collection of 56,240 examples</text><text x="32" y="365" font-size="18">dee Klengen huet sech <tspan font-weight="700" fill="#00685f">um Steier</tspan> vum Knuppauto d&#x27;Zänn ausgeschloen</text><text x="32" y="396" font-size="18">dee Klengen huet sech <tspan font-weight="700" fill="#00685f">un der Renkel</tspan> vum Knuppauto d&#x27;Zänn ausgeschloen</text><rect x="440" y="420" width="350" height="21" rx="4" fill="#dce6ee"/><rect x="440" y="420" width="337.40" height="21" rx="4" fill="#007c70"/><text x="812" y="437" font-size="17">0.964</text>
+</g></svg>

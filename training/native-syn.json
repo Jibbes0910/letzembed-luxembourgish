@@ -1,0 +1,69 @@
+{
+  "task": "syn",
+  "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+  "seed": 43,
+  "selected_epoch": 3,
+  "sizes": {
+    "test": 270,
+    "dev": 123,
+    "train": 1024
+  },
+  "split_sha256": {
+    "test": "341646596c99bb3aa898d5da59a56f2d065c634a6f7e0eda14e465cdf71d7e11",
+    "dev": "3320595da7f7b3e73197b57dd3ee40a2a51950ab31b32881a414c2d04db9a8e7",
+    "train": "6a455924ee0927c3474e34f468ab7f0b6c13134c8ea4c4d6f0159701783bb13b"
+  },
+  "adapter_sha256": "f5480b1e85f38bbbd4ffb760f47ea693a080daeec453bd1d00bf012567d30015",
+  "dev": [
+    {
+      "top1": 108,
+      "n": 123,
+      "mrr": 0.9390243902439024
+    },
+    {
+      "top1": 116,
+      "n": 123,
+      "mrr": 0.9715447154471545
+    },
+    {
+      "top1": 118,
+      "n": 123,
+      "mrr": 0.9796747967479674
+    },
+    {
+      "top1": 119,
+      "n": 123,
+      "mrr": 0.983739837398374
+    },
+    {
+      "top1": 119,
+      "n": 123,
+      "mrr": 0.983739837398374
+    }
+  ],
+  "test": {
+    "baseline": {
+      "top1": 211,
+      "n": 270,
+      "mrr": 0.8907407407407407
+    },
+    "selected": {
+      "top1": 233,
+      "n": 270,
+      "mrr": 0.9314814814814815
+    }
+  },
+  "paired": {
+    "gained": 34,
+    "lost": 12,
+    "score_ties": {
+      "baseline": 0,
+      "selected": 0
+    },
+    "equal_overlap": {
+      "n": 206,
+      "baseline": 158,
+      "selected": 177
+    }
+  }
+}

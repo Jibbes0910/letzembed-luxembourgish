@@ -1,0 +1,119 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "seed": 43,
+  "trainable": 24576,
+  "train_pairs": {
+    "en_lb": 2048,
+    "gloss": 1866
+  },
+  "dev": [
+    {
+      "en_lb": 296,
+      "fr_lb": 301,
+      "de_lb": 331,
+      "example_gloss": 110,
+      "gloss_example": 115
+    },
+    {
+      "en_lb": 365,
+      "fr_lb": 371,
+      "de_lb": 409,
+      "example_gloss": 146,
+      "gloss_example": 139
+    },
+    {
+      "en_lb": 379,
+      "fr_lb": 379,
+      "de_lb": 423,
+      "example_gloss": 152,
+      "gloss_example": 151
+    },
+    {
+      "en_lb": 383,
+      "fr_lb": 379,
+      "de_lb": 433,
+      "example_gloss": 149,
+      "gloss_example": 151
+    }
+  ],
+  "epoch": 3,
+  "test": {
+    "unadapted": {
+      "en_lb": 388,
+      "fr_lb": 391,
+      "de_lb": 431,
+      "example_gloss": 127,
+      "gloss_example": 120
+    },
+    "selected": {
+      "en_lb": 576,
+      "fr_lb": 597,
+      "de_lb": 626,
+      "example_gloss": 168,
+      "gloss_example": 169
+    }
+  },
+  "adapter_sha256": "8ab60cba4b8619e607be7f2e9609faf7650a7af3a89cab51a28348195f1012eb",
+  "multilingual_followup": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "seed": 43,
+    "trainable": 24576,
+    "train_pairs": {
+      "en_lb": 683,
+      "fr_lb": 683,
+      "de_lb": 682,
+      "gloss": 1866
+    },
+    "dev": [
+      {
+        "en_lb": 296,
+        "fr_lb": 301,
+        "de_lb": 331,
+        "example_gloss": 110,
+        "gloss_example": 115
+      },
+      {
+        "en_lb": 367,
+        "fr_lb": 370,
+        "de_lb": 408,
+        "example_gloss": 149,
+        "gloss_example": 143
+      },
+      {
+        "en_lb": 381,
+        "fr_lb": 389,
+        "de_lb": 425,
+        "example_gloss": 147,
+        "gloss_example": 149
+      },
+      {
+        "en_lb": 390,
+        "fr_lb": 397,
+        "de_lb": 444,
+        "example_gloss": 147,
+        "gloss_example": 145
+      }
+    ],
+    "epoch": 3,
+    "test": {
+      "unadapted": {
+        "en_lb": 388,
+        "fr_lb": 391,
+        "de_lb": 431,
+        "example_gloss": 127,
+        "gloss_example": 120
+      },
+      "selected": {
+        "en_lb": 586,
+        "fr_lb": 603,
+        "de_lb": 645,
+        "example_gloss": 174,
+        "gloss_example": 171
+      }
+    },
+    "adapter_sha256": "a595e435be6b2f5304517808574a1dad70a24ed420632ba36ea31b2a373444da",
+    "regroup_window": 4
+  }
+}

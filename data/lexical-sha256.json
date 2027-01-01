@@ -1,0 +1,11 @@
+{
+  "LETZ-SYN-test.jsonl": "2cfb730068297ddd256963bf4d22268a9dd7c9d8408c4875502b7cf14680be21",
+  "LETZ-SYN-train.jsonl": "af1d1534f7fc8db8a5723df6c2c1f7123fd7d5c006cc4c873ebd621996b80a6f",
+  "LETZ-SYN-val.jsonl": "f6b24059144ec7d6fe5a7decfc0f819305bdc78ef49cdb3ac1ada5d74200fe29",
+  "LETZ-TOP-test.jsonl": "9388df16077f9c1777da577a12920529c749dc100e54445b5ab87efd7eed4864",
+  "LETZ-TOP-train.jsonl": "3a236e7390ef8a5e519a6d16dbd69f83b3b2de6bbabb83db8dfb2378b9481b74",
+  "LETZ-TOP-val.jsonl": "5282508249850fea867304bfea1df80846469f3da1e97a0d86f6913ce45735de",
+  "LETZ-WoT-test.jsonl": "94a63fb8737eff588b58324fe2fbd1795303ff375fffdf3dab112a5eb1dbfd0e",
+  "LETZ-WoT-train.jsonl": "9570f5e38ad4acb48171242ac809083fb861039db4f251695c4277f07de510ac",
+  "LETZ-WoT-val.jsonl": "f35e04716111c88dfae77cfb39f0c1f04bf05e9b3bb02083cf299e3176d55079"
+}

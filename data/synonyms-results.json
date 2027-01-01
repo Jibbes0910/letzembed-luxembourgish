@@ -1,0 +1,109 @@
+{
+  "revision": "3f37054cde8ea01b89126abf8d3252b5bd6fa783",
+  "splits": {
+    "test": {
+      "source_rows": 602,
+      "groups": 299,
+      "removed": {
+        "entry_or_sense": 9,
+        "context_or_lemma": 20
+      },
+      "eligible": 270,
+      "sha256": "341646596c99bb3aa898d5da59a56f2d065c634a6f7e0eda14e465cdf71d7e11"
+    },
+    "dev": {
+      "source_rows": 602,
+      "groups": 298,
+      "removed": {
+        "context_or_lemma": 114,
+        "entry_or_sense": 8,
+        "label": 53
+      },
+      "eligible": 123,
+      "sha256": "3320595da7f7b3e73197b57dd3ee40a2a51950ab31b32881a414c2d04db9a8e7"
+    },
+    "train": {
+      "source_rows": 9224,
+      "groups": 3808,
+      "removed": {
+        "context_or_lemma": 778,
+        "entry_or_sense": 460,
+        "label": 941,
+        "ambiguous_context": 44
+      },
+      "eligible": 1585,
+      "sha256": "a8c5917e48e1e51f6830cde5391858c6c57b6607e735baa256ff41781a0a214e"
+    }
+  },
+  "encoder": "41caa8799c3cb8007d6d4d1e86e778d3aba1d5198c425709d4afbd6156a198a6",
+  "scores": {
+    "dev": {
+      "retrieval_v1": {
+        "correct": 111,
+        "ties": 0,
+        "total": 123,
+        "tie_adjusted_accuracy": 0.9024390243902439
+      },
+      "longer_label": {
+        "correct": 67,
+        "ties": 9,
+        "total": 123,
+        "tie_adjusted_accuracy": 0.5813008130081301
+      },
+      "lexical": {
+        "correct": 31,
+        "ties": 92,
+        "total": 123,
+        "tie_adjusted_accuracy": 0.6260162601626016
+      },
+      "overlap_ties": {
+        "retrieval_v1": {
+          "correct": 82,
+          "ties": 0,
+          "total": 92,
+          "tie_adjusted_accuracy": 0.8913043478260869
+        },
+        "longer_label": {
+          "correct": 44,
+          "ties": 6,
+          "total": 92,
+          "tie_adjusted_accuracy": 0.5108695652173914
+        }
+      }
+    },
+    "test": {
+      "retrieval_v1": {
+        "correct": 222,
+        "ties": 0,
+        "total": 270,
+        "tie_adjusted_accuracy": 0.8222222222222222
+      },
+      "longer_label": {
+        "correct": 140,
+        "ties": 19,
+        "total": 270,
+        "tie_adjusted_accuracy": 0.5537037037037037
+      },
+      "lexical": {
+        "correct": 61,
+        "ties": 206,
+        "total": 270,
+        "tie_adjusted_accuracy": 0.6074074074074074
+      },
+      "overlap_ties": {
+        "retrieval_v1": {
+          "correct": 164,
+          "ties": 0,
+          "total": 206,
+          "tie_adjusted_accuracy": 0.7961165048543689
+        },
+        "longer_label": {
+          "correct": 95,
+          "ties": 17,
+          "total": 206,
+          "tie_adjusted_accuracy": 0.5024271844660194
+        }
+      }
+    }
+  }
+}

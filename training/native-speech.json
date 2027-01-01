@@ -1,0 +1,56 @@
+{
+  "task": "speech",
+  "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+  "seed": 43,
+  "selected_epoch": 0,
+  "sizes": {
+    "train": 1024,
+    "dev": 512,
+    "test": 512
+  },
+  "split_sha256": {
+    "train": "5bebb84bc8d4ea3ddf0d72fe71d8451c8c66ba969e28de095c15f03f5c6d4fee",
+    "dev": "2ebe7e1ffd2ea183096ecd963638061d287c350c73f72867b4b35b9a8f4783ce",
+    "test": "848494efb925af4668bfb7aab26bcb4748483667a597a1a6fb137b1439e96e09"
+  },
+  "adapter_sha256": "faca85ddd07e2877877dd1d0e670573920b905abea6b7d74a778b93eecade436",
+  "dev": [
+    {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    },
+    {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    },
+    {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    },
+    {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    },
+    {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    }
+  ],
+  "test": {
+    "baseline": {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    },
+    "selected": {
+      "top1": 512,
+      "n": 512,
+      "mrr": 1.0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "build_backend"
+backend-path = ["."]
+
+[project]
+name = "letzembed"
+version = "0.4.0rc1"
+license = "Apache-2.0 AND CC-BY-4.0 AND CC0-1.0"
+license-files = ["LICENSE","LICENSES/*.txt","NOTICE.md", "data/UNICODE-LICENSE.txt"]
+description = "Luxembourgish sentence embeddings and semantic search"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3","onnxruntime>=1.20,<2","tokenizers==0.22.2","safetensors>=0.5,<1"]
+
+[project.optional-dependencies]
+web = ["fastapi>=0.115,<1","uvicorn>=0.34,<1"]
+torch = ["torch==2.8.0", "transformers==4.57.6"]
+
+[project.scripts]
+letzembed = "letzembed.__main__:main"
+
+[tool.setuptools]
+packages = ["letzembed","letzembed.collections"]
+package-dir = {"" = "src", "letzembed.collections" = "embeddings"}
+include-package-data = false
+
+[tool.setuptools.package-data]
+letzembed = ["explore.html", "retrieval/LICENSE", "retrieval/letz-v1.safetensors", "retrieval/training.json", "retrieval/large.json", "retrieval/large.safetensors"]
+"letzembed.collections" = ["lod.safetensors"]

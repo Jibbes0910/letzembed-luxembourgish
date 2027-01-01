@@ -1,0 +1,359 @@
+{
+  "selection": [
+    9,
+    "whiten-256-scaled"
+  ],
+  "development": [
+    {
+      "layer": 6,
+      "method": "raw",
+      "folds": [
+        {
+          "pairs": 34,
+          "choices": 255,
+          "ties": 0
+        },
+        {
+          "pairs": 35,
+          "choices": 262,
+          "ties": 0
+        },
+        {
+          "pairs": 26,
+          "choices": 251,
+          "ties": 0
+        },
+        {
+          "pairs": 23,
+          "choices": 240,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 28,
+        "choices": 241,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 6,
+      "method": "whiten-16-scaled",
+      "folds": [
+        {
+          "pairs": 62,
+          "choices": 274,
+          "ties": 0
+        },
+        {
+          "pairs": 68,
+          "choices": 277,
+          "ties": 0
+        },
+        {
+          "pairs": 77,
+          "choices": 293,
+          "ties": 0
+        },
+        {
+          "pairs": 57,
+          "choices": 271,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 68,
+        "choices": 272,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 9,
+      "method": "raw",
+      "folds": [
+        {
+          "pairs": 44,
+          "choices": 271,
+          "ties": 0
+        },
+        {
+          "pairs": 42,
+          "choices": 268,
+          "ties": 0
+        },
+        {
+          "pairs": 41,
+          "choices": 269,
+          "ties": 0
+        },
+        {
+          "pairs": 50,
+          "choices": 283,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 33,
+        "choices": 246,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 9,
+      "method": "whiten-256-scaled",
+      "folds": [
+        {
+          "pairs": 98,
+          "choices": 317,
+          "ties": 0
+        },
+        {
+          "pairs": 89,
+          "choices": 308,
+          "ties": 0
+        },
+        {
+          "pairs": 94,
+          "choices": 321,
+          "ties": 0
+        },
+        {
+          "pairs": 98,
+          "choices": 322,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 80,
+        "choices": 278,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 11,
+      "method": "raw",
+      "folds": [
+        {
+          "pairs": 18,
+          "choices": 247,
+          "ties": 0
+        },
+        {
+          "pairs": 11,
+          "choices": 237,
+          "ties": 0
+        },
+        {
+          "pairs": 16,
+          "choices": 246,
+          "ties": 0
+        },
+        {
+          "pairs": 10,
+          "choices": 235,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 10,
+        "choices": 220,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 11,
+      "method": "whiten-4-scaled",
+      "folds": [
+        {
+          "pairs": 76,
+          "choices": 289,
+          "ties": 0
+        },
+        {
+          "pairs": 88,
+          "choices": 284,
+          "ties": 0
+        },
+        {
+          "pairs": 88,
+          "choices": 304,
+          "ties": 0
+        },
+        {
+          "pairs": 73,
+          "choices": 280,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 70,
+        "choices": 267,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 12,
+      "method": "raw",
+      "folds": [
+        {
+          "pairs": 20,
+          "choices": 235,
+          "ties": 0
+        },
+        {
+          "pairs": 30,
+          "choices": 238,
+          "ties": 0
+        },
+        {
+          "pairs": 20,
+          "choices": 237,
+          "ties": 0
+        },
+        {
+          "pairs": 21,
+          "choices": 239,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 18,
+        "choices": 216,
+        "ties": 0
+      }
+    },
+    {
+      "layer": 12,
+      "method": "whiten-4-scaled",
+      "folds": [
+        {
+          "pairs": 58,
+          "choices": 254,
+          "ties": 0
+        },
+        {
+          "pairs": 57,
+          "choices": 259,
+          "ties": 0
+        },
+        {
+          "pairs": 69,
+          "choices": 275,
+          "ties": 0
+        },
+        {
+          "pairs": 59,
+          "choices": 270,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 45,
+        "choices": 222,
+        "ties": 0
+      }
+    },
+    {
+      "layer": "cls",
+      "method": "raw",
+      "folds": [
+        {
+          "pairs": 26,
+          "choices": 240,
+          "ties": 0
+        },
+        {
+          "pairs": 18,
+          "choices": 234,
+          "ties": 0
+        },
+        {
+          "pairs": 17,
+          "choices": 231,
+          "ties": 0
+        },
+        {
+          "pairs": 20,
+          "choices": 229,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 25,
+        "choices": 220,
+        "ties": 0
+      }
+    },
+    {
+      "layer": "cls",
+      "method": "whiten-16",
+      "folds": [
+        {
+          "pairs": 56,
+          "choices": 255,
+          "ties": 0
+        },
+        {
+          "pairs": 51,
+          "choices": 249,
+          "ties": 0
+        },
+        {
+          "pairs": 34,
+          "choices": 230,
+          "ties": 0
+        },
+        {
+          "pairs": 48,
+          "choices": 246,
+          "ties": 0
+        }
+      ],
+      "development": {
+        "pairs": 44,
+        "choices": 229,
+        "ties": 0
+      }
+    }
+  ],
+  "sha256": "74cd404adfd57a2fcf8901744c876c43d834098ad0a157c8e4f9ed8fc7e19206",
+  "partitions": {
+    "test": {
+      "n": 1383,
+      "sha256": "6c2c6c454e76fe1cb7a15b7a42c3ad316652dd29da1b319e3fd7f76f2fa8d8f1"
+    },
+    "validation": {
+      "n": 219,
+      "sha256": "a1eeac3905a13e99cfb7530900e8bd39050f1a64c5a9bc1bc1c8519b035a700f"
+    },
+    "train": {
+      "n": 944,
+      "sha256": "c72e441c3d03b020a5cfb5566eddd4140aafe0e34515b63036d87d621a3447e0"
+    }
+  },
+  "test": {
+    "n": 1383,
+    "groups": 698,
+    "scores": {
+      "raw": {
+        "pairs": 210,
+        "choices": 1557,
+        "ties": 0
+      },
+      "selected": {
+        "pairs": 594,
+        "choices": 1884,
+        "ties": 0
+      }
+    },
+    "changes": {
+      "raw": {
+        "gained": 461,
+        "lost": 77,
+        "interval_pp": [
+          24.73,
+          30.77
+        ]
+      }
+    }
+  }
+}

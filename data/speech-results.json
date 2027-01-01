@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "train": {
+      "files": 325,
+      "aligned": 14676,
+      "identical": 3756,
+      "markers": 111,
+      "length": 378,
+      "weak_alignment": 12,
+      "invalid_times": 1,
+      "duplicates": 328,
+      "retained": 10090
+    },
+    "dev": {
+      "files": 62,
+      "aligned": 1844,
+      "identical": 290,
+      "markers": 49,
+      "length": 647,
+      "invalid_times": 2,
+      "weak_alignment": 4,
+      "duplicates": 5,
+      "retained": 847
+    },
+    "test": {
+      "files": 88,
+      "aligned": 2136,
+      "length": 428,
+      "identical": 492,
+      "markers": 28,
+      "weak_alignment": 1,
+      "retained": 1187
+    }
+  },
+  "sha256": "8c453e4089b530604f6aa9324f3beef1c913bc5c87d1837808efe713e67f7d90"
+}

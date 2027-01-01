@@ -1,0 +1,78 @@
+{
+  "cldr": "49.1.0",
+  "revision": "72ac80309c11b63a0a67f64211ac10274fa49bf7",
+  "split_text_occurrences": 43040,
+  "domains": {
+    "annotations": {
+      "shared": 1263,
+      "overlap_by_partition": {},
+      "excluded": {
+        "identical_to_target": 192,
+        "ambiguous_or_empty": 23
+      },
+      "eligible": 1048,
+      "lb_available": 1263,
+      "retrieval": {
+        "de_lb": {
+          "top1": 495,
+          "top5": 688
+        },
+        "fr_lb": {
+          "top1": 397,
+          "top5": 594
+        },
+        "en_lb": {
+          "top1": 468,
+          "top5": 657
+        }
+      }
+    },
+    "languages": {
+      "shared": 593,
+      "overlap_by_partition": {},
+      "excluded": {
+        "identical_to_target": 208
+      },
+      "eligible": 385,
+      "lb_available": 605,
+      "retrieval": {
+        "de_lb": {
+          "top1": 333,
+          "top5": 362
+        },
+        "fr_lb": {
+          "top1": 273,
+          "top5": 323
+        },
+        "en_lb": {
+          "top1": 295,
+          "top5": 330
+        }
+      }
+    },
+    "territories": {
+      "shared": 288,
+      "overlap_by_partition": {},
+      "excluded": {
+        "identical_to_target": 216
+      },
+      "eligible": 72,
+      "lb_available": 288,
+      "retrieval": {
+        "de_lb": {
+          "top1": 66,
+          "top5": 72
+        },
+        "fr_lb": {
+          "top1": 57,
+          "top5": 70
+        },
+        "en_lb": {
+          "top1": 63,
+          "top5": 70
+        }
+      }
+    }
+  },
+  "fingerprint": "41caa8799c3cb8007d6d4d1e86e778d3aba1d5198c425709d4afbd6156a198a6"
+}

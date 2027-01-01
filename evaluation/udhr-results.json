@@ -1,0 +1,86 @@
+{
+  "edition": "d3d38276c91668df9ac4e33e5dac7cd3a14c12b2",
+  "split_text_occurrences_checked": 43040,
+  "retrieval": {
+    "fingerprint": "41caa8799c3cb8007d6d4d1e86e778d3aba1d5198c425709d4afbd6156a198a6",
+    "metrics": {
+      "en_lb": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "lb_en": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "fr_lb": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "lb_fr": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "de_lb": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "lb_de": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      }
+    }
+  },
+  "candidate": {
+    "sha256": "d0951dfb5357a0efa97e30df0aec7c6b972f3187fa74cbbbac43830eab8b2cd1",
+    "metrics": {
+      "en_lb": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "lb_en": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "fr_lb": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "lb_fr": {
+        "queries": 50,
+        "top1": 49,
+        "top5": 50,
+        "mrr": 0.99
+      },
+      "de_lb": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      },
+      "lb_de": {
+        "queries": 50,
+        "top1": 50,
+        "top5": 50,
+        "mrr": 1.0
+      }
+    }
+  }
+}
